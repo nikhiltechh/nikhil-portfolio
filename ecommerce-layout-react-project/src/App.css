@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+}
+
+/* Product Cards */
+
+.card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  transition: 0.3s;
+}
+
+
+/* Product Images */
+
+.card-img-top {
+  width: 100%;
+  object-fit: cover;
+}
+
+
+/* Buttons */
+
+.btn {
+  border-radius: 5px;
+}
+
+
+/* Headings */
+
+h1 {
+  font-weight: 600;
+}
+
+h3,
+h4,
+h5 {
+  font-weight: 600;
+}
+
+
+/* Forms */
+
+form {
+  max-width: 700px;
+}
+
+
+/* Checkout */
+
+textarea {
+  resize: none;
+}
+
+
+/* Footer */
+
+footer {
+  margin-top: 50px;
+}

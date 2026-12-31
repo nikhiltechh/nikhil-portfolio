@@ -1,0 +1,353 @@
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+
+
+#navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 70px;
+    background:#0d6efd;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.logo img{
+    width:60px;
+}
+
+.logo h2{
+    color:white;
+    margin-left:10px;
+    font-size:30px;
+}
+
+#navbar ul{
+    display:flex;
+}
+
+#navbar ul li{
+    list-style:none;
+}
+
+#navbar ul li a{
+    text-decoration:none;
+    color:white;
+    padding:12px 20px;
+    margin:0px 5px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+#navbar ul li a:hover,
+#navbar ul li a.active{
+
+    background:white;
+    color:#0d6efd;
+
+}
+
+#home{
+
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    height:520px;
+    position:relative;
+
+}
+.h-primary{
+    color: white;
+    font-size: 60px;
+    padding: 50px;
+}
+section p{
+    color: white;
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 60px;
+}
+
+
+#home::before{
+
+    content:"";
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:url("../images/d2.jpg") no-repeat center center/cover;
+
+    z-index:-1;
+
+    opacity:0.9;
+
+}
+.btn{
+
+
+padding: 15px 35px;
+border: none;
+background-color: blue;
+color: white;
+font-size: 18px;
+border-radius: 8px;
+cursor: pointer;
+}
+
+.btn:hover{
+    background-color: #fbf9f9;
+    color: blue;
+    
+}
+#products{
+
+    padding:80px 70px;
+    background:#ffffff;
+
+}
+
+.heading{
+
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+    color:#222;
+
+}
+
+.product-container{
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 30px;
+
+}
+
+.card{
+    border-radius: 12px;
+    text-align: center;
+    padding: 20px;
+    transition: 0.4s;
+    box-shadow: 0px 5px 15px rgb(142, 139, 139);
+    background-color: white;
+    text-align: center;
+}
+
+.card:hover{
+    background-color: #0d6efd;
+    color: white;
+}
+
+.card img{
+
+    width:180px;
+    height:180px;
+}
+
+.card h2{
+
+    margin-top:20px;
+    color:#222;
+
+}
+
+.card p{
+
+    margin:15px 0px;
+    font-size:20px;
+    color:#d4d4d4;
+    font-weight:bold;
+
+}
+
+.card .btn{
+
+     padding:15px 35px;
+    border:none;
+    background:#0d6efd;
+    color: #e3e3e3;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.card .btn:hover{
+    background-color: #f9f5f5;
+    color: #0d6efd;;
+}
+#services{
+
+    padding:80px 70px;
+
+    background:#f8f9fa;
+
+    text-align: center;
+     padding: 10px;
+
+}
+.h-secondary{
+    
+    font-size: 2.6rem;
+    padding: 60px;
+}
+
+.service-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.service-box{
+
+    background:white;
+
+    text-align:center;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0px 5px 12px rgba(0,0,0,0.15);
+
+    transition:0.3s;
+
+}
+
+
+.service-box img{
+
+    width:80px;
+
+}
+
+.service-box h2{
+
+    margin:20px;
+
+}
+
+.service-box p{
+
+    line-height:28px;
+    color: #0d6efd;
+
+}
+.service-box:hover{
+
+    transform:scale(1.05);
+
+}    
+
+
+#offers{
+
+    background-color: #909090;
+
+    height:350px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    position:relative;
+
+}
+
+#offers::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:black;
+
+    opacity:0.55;
+
+}
+
+.offer-content{
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+.offer-content h1{
+
+    color:white;
+
+    font-size:50px;
+
+    margin-bottom:20px;
+
+}
+
+.offer-content p{
+
+    color:white;
+
+    font-size:22px;
+
+    margin-bottom:25px;
+
+}
+
+#contact{
+    padding: 80px 70px;
+}
+form{
+    width: 60%;
+    margin: auto;
+}
+.form-group{
+    margin: 20px 0px;
+}
+.form-group input,.form-group textarea{
+    width: 100% ;
+    padding: 15px;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    font-size: 18px;
+
+}
+form .btn{
+    width: 100%;
+}
